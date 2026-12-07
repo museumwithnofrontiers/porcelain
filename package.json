@@ -15,7 +15,7 @@
     "namespace": "porcelain"
   },
   "dependencies": {
-    "@museumwnf/porcelain-data": "^1.0.29",
+    "@museumwnf/porcelain-data": "^1.0.30",
     "@museumwnf/viewer-core": "^3.1.0",
     "@museumwnf/viewer-i18n": "^7.2.0",
     "@museumwnf/viewer-layout": "^3.103.0",
